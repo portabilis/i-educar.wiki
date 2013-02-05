@@ -14,6 +14,7 @@ No terminal, executar os seguintes comandos:
   
 * Instalação apache, php e pgvm  
   ```$ curl -L https://raw.github.com/gist/4711321/1_ambiente_desenvolvimento.sh | bash```  
+  ```$ source ~/.bashrc```  
 
 * Instalação banco de dados postgresql 8.2  
   ```$ curl -L https://raw.github.com/gist/4711321/2_db.sh | bash```  
@@ -22,7 +23,7 @@ No terminal, executar os seguintes comandos:
   ```$ git clone git://github.com/portabilis/ieducar.git```    
 
 * Instalação dos pacotes pear (dependências i-Educar)  
-  ```$ sh ~/ieducar/ieducar/scripts/install_pear_packages.sh```  
+  ```$ bash ~/ieducar/ieducar/scripts/install_pear_packages.sh```  
 
 * Configuração do apache  
   ```$ curl -L https://raw.github.com/gist/4711321/3_vhost.sh | bash```  
