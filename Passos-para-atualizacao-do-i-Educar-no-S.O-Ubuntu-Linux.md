@@ -10,7 +10,7 @@ Nesta página é apresentado um passo a passo, sobre como atualizar o i-Educar n
   ```$ cd ~/ieducar```  
   ```$ git pull origin master```    
 
-* ou, caso você tenha clona o i-Educar da versão de desenvolvimento original (github.com/ieducar/ieducar), no terminal, execute:  
+* ou, caso você tenha clonado o i-Educar da versão de desenvolvimento original ([github.com/ieducar/ieducar](github.com/ieducar/ieducar)), no terminal, execute:  
   ```$ cd ~/ieducar```  
     
   (é necessário adicionar um repositório remoto apenas uma vez)  
