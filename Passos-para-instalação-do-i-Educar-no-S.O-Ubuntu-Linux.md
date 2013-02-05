@@ -51,6 +51,15 @@ Definir as configurações mailer, necessário para habilitar o envio de emails.
 ### Login
 Após salvar as configurações, o login pode ser feito na aplicação acessando http://ieducar.local/ com usuário e senha <b>admin</b>.
 
+### Inicialização cluster postgresql
+A cada inicialização do sistema, o cluster do postgres precisará ser inicializado executando:  
+```$ bash ~/ieducar/ieducar/scripts/db.sh start```  
+
+Da mesma maneira, o cluster pode ser parado executando:  
+```$ bash ~/ieducar/ieducar/scripts/db.sh stop```  
+
+Caso o cluster não seja inicializado, o banco de dados estará offline, impedindo que a aplicação seja acessada.
+
 --
   
 [Portabilis Tecnologia](http://www.portabilis.com.br/)
