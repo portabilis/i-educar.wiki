@@ -1,0 +1,53 @@
+Nesta página é apresentado um passo a passo, sobre como instalar o i-Educar no Sistema Operacional Ubuntu Linux:  
+
+* <b>Duvidas</b> sobre a instalação devem ser enviadas para o [Fórum de suporte i-Educar](http://www.softwarepublico.gov.br/dotlrn/clubs/ieducar/forums/forum-view?forum_id=6900707)
+
+* <b>Bugs / sugestões</b> devem ser enviadas para o [Fórum de desenvolvimento i-Educar](http://www.softwarepublico.gov.br/dotlrn/clubs/ieducar/forums/forum-view?forum_id=6900706)
+
+--  
+  
+No terminal, executar os seguintes comandos:  
+```$ cd ~```  
+```$ sudo apt-get install curl```  
+
+### Instalação e configuração do ambiente de desenvolvimento
+  
+* Instalação apache, php e pgvm  
+  ```$ curl -L https://raw.github.com/gist/4711321/1_ambiente_desenvolvimento.sh | bash```  
+
+* Instalação banco de dados postgresql 8.2  
+  ```$ curl -L https://raw.github.com/gist/4711321/2_db.sh | bash```  
+
+* Clone do código fonte  
+  ```$ git clone git://github.com/portabilis/ieducar.git```    
+  ```$ sh ~/ieducar/ieducar/scripts/install_pear_packages.sh```  
+
+* Configuração do apache  
+  ```$ curl -L https://raw.github.com/gist/4711321/3_vhost.sh | bash```  
+
+* Configuração git  
+  ```$ git config --global user.name "Seu Nome Completo"```    
+  ```$ git config --global user.email seu_email@dominio.com```  
+
+### Configurações finais do i-Educar  
+Após instalar as dependências necessárias, restaurar o banco de dados, clonar código fonte e configurar o apache, é necessário finalizar as configurações do i-Educar, para isto, basta editar o arquivo de configurações:
+
+```$ nano /ieducar/ieducar/configuration/ieducar.ini```
+
+* <b>Recaptcha</b>  
+Criar conta para o recaptcha em http://google.com/recaptcha/admin/create  
+o recaptcha é exibido na redefinição de senha e após várias tentativas de logins sem sucesso.
+
+  Após criar a conta, definir no arquivo de configuração as recaptcha (sem aspas)
+  <pre><code>app.recaptcha.public_key  = ...
+  app.recaptcha.private_key = ...</code></pre>
+
+* <b>Mailer</b>  
+Definir as configurações mailer, necessário para habilitar o envio de emails.   
+
+### Login
+Após salvar as configurações, o login pode ser feito na aplicação acessando http://ieducar.local/ com usuário e senha <b>admin</b>.
+
+--
+  
+[Portabilis Tecnologia](http://www.portabilis.com.br/)
