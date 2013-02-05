@@ -35,7 +35,7 @@ No terminal, executar os seguintes comandos:
 ### Configurações finais do i-Educar  
 Após instalar as dependências necessárias, restaurar o banco de dados, clonar código fonte e configurar o apache, é necessário finalizar as configurações do i-Educar, para isto, basta editar o arquivo de configurações:
 
-```$ nano /ieducar/ieducar/configuration/ieducar.ini```
+```$ nano ~/ieducar/ieducar/configuration/ieducar.ini```
 
 * <b>Recaptcha</b>  
 Criar conta para o recaptcha em http://google.com/recaptcha/admin/create  
