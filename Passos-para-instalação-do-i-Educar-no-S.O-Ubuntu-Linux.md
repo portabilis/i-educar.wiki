@@ -20,6 +20,8 @@ No terminal, executar os seguintes comandos:
 
 * Clone do código fonte  
   ```$ git clone git://github.com/portabilis/ieducar.git```    
+
+* Instalação dos pacotes pear (dependências i-Educar)  
   ```$ sh ~/ieducar/ieducar/scripts/install_pear_packages.sh```  
 
 * Configuração do apache  
