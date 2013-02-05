@@ -41,7 +41,7 @@ Após instalar as dependências necessárias, restaurar o banco de dados, clonar
 Criar conta para o recaptcha em http://google.com/recaptcha/admin/create  
 o recaptcha é exibido na redefinição de senha e após várias tentativas de logins sem sucesso.
 
-  Após criar a conta, definir no arquivo de configuração as recaptcha (sem aspas)
+  Após criar a conta, definir no arquivo de configuração as chaves recaptcha (sem aspas)
   <pre><code>app.recaptcha.public_key  = ...
   app.recaptcha.private_key = ...</code></pre>
 
