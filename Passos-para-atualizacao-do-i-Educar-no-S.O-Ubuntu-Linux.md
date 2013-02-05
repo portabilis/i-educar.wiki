@@ -6,17 +6,9 @@ Nesta página é apresentado um passo a passo, sobre como atualizar o i-Educar n
 
 --  
   
-* caso você tenha clonado o i-Educar diretamente deste repositório, no terminal, execute:  
+* Uma vez que você tenha clonado o i-Educar do repositório portabilis/ieducar, no terminal, execute:  
   ```$ cd ~/ieducar```  
   ```$ git pull origin master```    
-
-* ou, caso você tenha clonado o i-Educar da versão de desenvolvimento original ([github.com/ieducar/ieducar](github.com/ieducar/ieducar)), no terminal, execute:  
-  ```$ cd ~/ieducar```  
-    
-  (é necessário adicionar um repositório remoto apenas uma vez)  
-  ```$ git remote add portabilis git://github.com/portabilis/ieducar.git```  
-    
-  ```$ git pull portabilis master```    
 
 Este procedimento puxará as ultimas alterações da branch master, note que poderá ser necessário corrigir conflitos, caso você tenha alterado algum arquivo que também foi alterado recentemente.
 
