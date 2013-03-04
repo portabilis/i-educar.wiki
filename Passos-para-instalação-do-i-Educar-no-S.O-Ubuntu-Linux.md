@@ -4,38 +4,47 @@ Nesta página é apresentado um passo a passo, sobre como instalar o i-Educar no
 
 * <b>Bugs / sugestões</b> devem ser enviadas para o [Fórum de desenvolvimento i-Educar](http://www.softwarepublico.gov.br/dotlrn/clubs/ieducar/forums/forum-view?forum_id=6900706)
 
+--
+
+### Pré-requisitos para o servidor de instalação
+* PHP versão 5.3.x
+* Conexão a internet, necessário para funcionamento do recaptcha, uma vez que este é um serviço [provido pelo Google](http://www.google.com/recaptcha).
+
+### Pré-requisitos para acessar o i-Educar
+* Conexão a internet (mesmo que o i-Educar esteja instalado em servidores na rede local), uma vez que algumas bibliotecas como jQuery são obtidas do [Google CDN](https://developers.google.com/speed/libraries/) para aumentar a velocidade no carregamento de tais bibliotecas.
+
 --  
   
 No terminal, executar os seguintes comandos:  
-```cd ~```  
-```sudo apt-get install curl```  
+```$ cd ~```  
+```$ sudo apt-get install curl```  
 
 ### Instalação e configuração do ambiente de desenvolvimento
   
 * Instalação apache, php e pgvm  
-  ```curl -L https://raw.github.com/gist/4711321/1_ambiente_desenvolvimento.sh | bash```  
-  ```source ~/.bashrc```  
+  ```$ curl -L https://raw.github.com/gist/4711321/1_ambiente_desenvolvimento.sh | bash```  
+  ```$ source ~/.bashrc```  
 
 * Instalação banco de dados postgresql 8.2  
-  ```curl -L https://raw.github.com/gist/4711321/2_db.sh | bash```  
+  ```$ curl -L https://raw.github.com/gist/4711321/2_db.sh | bash```  
 
 * Clone do código fonte  
-  ```git clone git://github.com/portabilis/ieducar.git```    
+  ```$ git clone git://github.com/portabilis/ieducar.git```    
 
 * Instalação dos pacotes pear (dependências i-Educar)  
-  ```bash ~/ieducar/ieducar/scripts/install_pear_packages.sh```  
+  ```$ bash ~/ieducar/ieducar/scripts/install_pear_packages.sh```  
 
 * Configuração do apache  
-  ```curl -L https://raw.github.com/gist/4711321/3_vhost.sh | bash```  
+  ```$ curl -L https://raw.github.com/gist/4711321/3_vhost.sh | bash```  
 
 * Configuração git  
-  ```git config --global user.name "Seu Nome Completo"```    
-  ```git config --global user.email seu_email@dominio.com```  
+  ```$ git config --global user.name "Seu Nome Completo"```    
+  ```$ git config --global user.email seu_email@dominio.com```  
 
 ### Configurações finais do i-Educar  
 Após instalar as dependências necessárias, restaurar o banco de dados, clonar código fonte e configurar o apache, é necessário finalizar as configurações do i-Educar, para isto, basta editar o arquivo de configurações:
 
-```nano ~/ieducar/ieducar/configuration/ieducar.ini```
+```$ nano ~/ieducar/ieducar/configuration/ieducar.ini```
 
 * <b>Recaptcha</b>  
 Criar conta para o recaptcha em http://google.com/recaptcha/admin/create  
@@ -53,10 +62,10 @@ Após salvar as configurações, o login pode ser feito na aplicação acessando
 
 ### Inicialização cluster postgresql
 A cada inicialização do sistema operacional, o cluster do postgres precisará ser inicializado executando:  
-```bash ~/ieducar/ieducar/scripts/db.sh start```  
+```$ bash ~/ieducar/ieducar/scripts/db.sh start```  
 
 Da mesma maneira, o cluster pode ser parado executando:  
-```bash ~/ieducar/ieducar/scripts/db.sh stop```  
+```$ bash ~/ieducar/ieducar/scripts/db.sh stop```  
 
 Caso o cluster não seja inicializado, o banco de dados estará offline, impedindo que a aplicação seja acessada.
 
