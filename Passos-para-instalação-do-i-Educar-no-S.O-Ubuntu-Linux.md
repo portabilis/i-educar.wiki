@@ -11,7 +11,7 @@ Nesta página é apresentado um passo a passo, sobre como instalar o i-Educar no
 * Conexão a internet, necessário para funcionamento do recaptcha, uma vez que este é um serviço [provido pelo Google](http://www.google.com/recaptcha).
 
 ### Pré-requisitos para acessar o i-Educar
-* Conexão a internet (mesmo que o i-Educar esteja instalado em servidores na rede local), uma vez que algumas bibliotecas como jQuery são obtidas do [Google CDN](https://developers.google.com/speed/libraries/) para aumentar a velocidade no carregamento de tais bibliotecas.
+* Conexão a internet (mesmo que o i-Educar esteja instalado em servidores na rede local), uma vez que algumas bibliotecas utilizadas pelo i-Educar, como o jQuery são obtidas do [Google CDN](https://developers.google.com/speed/libraries/) para aumentar a velocidade no carregamento de tais bibliotecas.
 
 --  
   
