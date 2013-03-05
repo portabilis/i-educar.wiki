@@ -6,7 +6,11 @@ Nesta página é apresentado um passo a passo, sobre como instalar o i-Educar no
 
 --
 
-No terminal, executar os seguintes comandos:  
+### Primeiros passos
+
+* Conecte-se no terminal utilizando seu usuário (<b>não conecte como root</b>, ou o banco de dados não poderá ser iniciado).
+* Continue a instalação executando os comandos abaixo:  
+
 ```$ cd ~```  
 ```$ sudo apt-get install curl```  
 
