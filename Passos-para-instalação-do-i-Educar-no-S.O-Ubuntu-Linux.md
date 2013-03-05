@@ -16,11 +16,11 @@ Nesta página é apresentado um passo a passo, sobre como instalar o i-Educar no
 
 ### Instalação e configuração do ambiente de desenvolvimento
   
-* Instalação apache, php e pgvm  
+* Instalação apache e php  
   ```curl -L https://raw.github.com/gist/4711321/1_ambiente_desenvolvimento.sh | bash```  
   ```source ~/.bashrc```  
 
-* Instalação banco de dados postgresql 8.2  
+* Instalação banco de dados postgresql 8.2 via pgvm  
   ```curl -L https://raw.github.com/gist/4711321/2_db.sh | bash```  
 
 * Clone do código fonte  
