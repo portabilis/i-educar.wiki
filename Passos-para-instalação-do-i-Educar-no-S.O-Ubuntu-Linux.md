@@ -29,10 +29,10 @@ Com um usuário <b>diferente do root</b>, execute os comandos abaixo:
   
 * Instalação apache e php  
   ```curl -L https://raw.github.com/gist/4711321/1_ambiente_desenvolvimento.sh | bash```  
-  ```source ~/.bashrc```  
 
 * Instalação banco de dados postgresql 8.2 via pgvm  
   ```curl -L https://raw.github.com/gist/4711321/2_db.sh | bash```  
+  ```source ~/.bashrc```  
 
 * Clone do código fonte  
   ```git clone git://github.com/portabilis/ieducar.git```    
