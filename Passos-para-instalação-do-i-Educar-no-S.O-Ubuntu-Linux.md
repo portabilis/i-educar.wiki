@@ -6,11 +6,22 @@ Nesta página é apresentado um passo a passo, sobre como instalar o i-Educar no
 
 --
 
+### Antes de começar
+
+Todos os passos para instalação abaixo devem ser executados logado com um usuário <b>diferente do root</b>, caso você execute os comandos logado como root o banco de dados não poderá ser iniciado.
+
+* Caso você ainda não tenha criado um usuário, crie um executando:
+```sudo useradd --create-home --groups sudo --shell /bin/bash ieducar```
+
+  E então defina a senha do usuário (não esqueça esta senha, ela será usada para logar como este usuário):  
+  ```sudo passwd ieducar```
+
+  Após isto conecte-se como o novo usuário:  
+  ```sudo su ieducar```
+
 ### Primeiros passos
 
-* Conecte-se no terminal utilizando seu usuário (<b>não conecte como root</b>, ou o banco de dados não poderá ser iniciado).
-* Continue a instalação executando os comandos abaixo:  
-
+Com um usuário <b>diferente do root</b>, execute os comandos abaixo:  
 ```cd ~```  
 ```sudo apt-get install curl```  
 
@@ -42,10 +53,11 @@ Após instalar as dependências necessárias, restaurar o banco de dados, clonar
 ```nano ~/ieducar/ieducar/configuration/ieducar.ini```
 
 * <b>Recaptcha</b>  
-Criar conta para o recaptcha em http://google.com/recaptcha/admin/create  
-o recaptcha é exibido na redefinição de senha e após várias tentativas de logins sem sucesso.
-
-  Após criar a conta, definir no arquivo de configuração as chaves recaptcha (sem aspas)
+O recaptcha é exibido na redefinição de senha e após várias tentativas de logins sem sucesso.
+  * Crie uma conta para o recaptcha em http://google.com/recaptcha/admin/create  
+  <b>marcando a opção para usar a chave em todos domínios</b>.   
+  
+  * Após criar a conta, definir no arquivo de configuração as chaves recaptcha (sem aspas)
   <pre><code>app.recaptcha.public_key  = ...
   app.recaptcha.private_key = ...</code></pre>
 
