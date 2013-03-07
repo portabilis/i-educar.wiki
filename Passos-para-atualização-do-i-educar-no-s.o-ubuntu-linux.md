@@ -1,6 +1,11 @@
 Nesta página é apresentado um passo a passo, sobre como atualizar o i-Educar no Sistema Operacional Ubuntu Linux:  
 
-Uma vez que você tenha instalado o i-Educar seguindo as [instruções de instalação](http://goo.gl/thhmv), no terminal, execute:  
+### Requisitos para atualização
+* Conhecimento da ferramenta de versionamento [git](http://git-scm.com/)
+* Instalação do i-Educar conforme [instruções de instalação](http://goo.gl/thhmv).
+
+### Passos para atualização
+Logado no terminal com o usuário criado (<b>diferente do root</b>), execute:  
 ```cd ~/ieducar```  
 ```git pull origin master```    
 
