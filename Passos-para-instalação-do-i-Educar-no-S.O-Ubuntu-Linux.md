@@ -78,6 +78,16 @@ Da mesma maneira, o cluster pode ser parado executando:
 
 Caso o cluster não seja inicializado, o banco de dados estará offline, impedindo que a aplicação seja acessada.
 
+* Para inicializar o cluster do banco de dados junto com o sistema operacional, basta adicionar um job, ex:
+
+  * Primeiro abra o crontab:  
+  ```crontab -e```  
+    
+  * Em seguida adicione ao final do arquivo esta linha:  
+  ```@reboot ~/ieducar/ieducar/scripts/db.sh start```
+
+  * Após salvar o crontab, o cluster do banco de dados deve ser automaticamente iniciado junto com sistema operacional.
+
 --
 
 ### Pré-requisitos para o servidor de instalação
