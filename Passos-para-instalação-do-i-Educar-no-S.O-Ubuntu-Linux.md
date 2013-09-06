@@ -52,61 +52,6 @@ Após instalar as dependências necessárias, restaurar o banco de dados, clonar
 
 ```nano ~/ieducar/ieducar/configuration/ieducar.ini```
 
-<b>Configuração dos arquivos: hosts e httpd.conf</b>
-
-* Inserir em \etc\hosts
-
-127.0.0.1       localhost
-127.0.1.1       portabilis-Vost
-ro-3550
-127.0.0.1       localhost.localdomain portabilis.local
-127.0.0.1       comunidade.local
-127.0.0.1       site.local
-192.168.0.253   postgresql-8.2
-
-# The following lines are desirable for IPv6 capable hosts
-::1     ip6-localhost ip6-loopback
-fe00::0 ip6-localnet
-ff00::0 ip6-mcastprefix
-ff02::1 ip6-allnodes
-ff02::2 ip6-allrouters
-
-
-* Inserir em \etc\apache2\httpd.conf
-
-<Directory />
-	Options FollowSymLinks
-        AllowOverride All
-</Directory>
-
-NameVirtualHost *:80
-
-SetEnv CORE_EXT_CONFIGURATION_ENV development
-
-<VirtualHost *:80>
-       ServerName portabilis.local
-       ServerAlias portabilis.local
-       DocumentRoot /home/portabilis/projects/ieducar/portabilis/ieducar
-</VirtualHost>
-
-<VirtualHost *:80>
-       ServerName comunidade.local
-       ServerAlias comunidade.local
-       DocumentRoot /home/portabilis/projects/ieducar/comunidade/ieducar
-</VirtualHost>
-
-#<Directory /home/portabilis/public_www/ieducar/ieducar/module>
-#        AllowOverride All
-#</Directory>
-
-#<Directory /home/portabilis/public_www/test/ieducar/module>
-#        AllowOverride All
-#</Directory>
-<Directory /home/portabilis/projects/ieducar/site/www>
-        AllowOverride All
-</Directory>
-
-
 * <b>Recaptcha</b>  
 O recaptcha é exibido na redefinição de senha e após várias tentativas de logins sem sucesso.
   * Crie uma conta para o recaptcha em http://google.com/recaptcha/admin/create  
