@@ -52,10 +52,6 @@ Após instalar as dependências necessárias, restaurar o banco de dados, clonar
 
 ```nano ~/ieducar/ieducar/configuration/ieducar.ini```
 
-* <b>Configurar o hosts e httpd.conf</b>
-
-Para configurar os arquivos basta acessar o [docs](https://docs.google.com/a/portabilis.com.br/document/d/1i9JWYbvt-MCNX0duEF0voBn_JsDT6CYn3nZOxq8GdaI/edit)
-
 * <b>Recaptcha</b>  
 O recaptcha é exibido na redefinição de senha e após várias tentativas de logins sem sucesso.
   * Crie uma conta para o recaptcha em http://google.com/recaptcha/admin/create  
