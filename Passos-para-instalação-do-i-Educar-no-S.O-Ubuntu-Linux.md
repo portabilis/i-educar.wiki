@@ -28,11 +28,11 @@ Com um usuário <b>diferente do root</b>, execute os comandos abaixo:
 ### Instalação e configuração do ambiente de desenvolvimento
   
 * Instalação apache, php e pgvm  
-  ```curl -L https://raw.github.com/gist/4711321/1_ambiente_desenvolvimento.sh | bash```  
+  ```curl -L https://gist.github.com/lucasdavila/4711321/raw/53e3464ff5e81d165717a50046d03e8bde979d61/1_ambiente_desenvolvimento.sh | bash```  
   ```source ~/.bashrc```  
 
 * Instalação banco de dados postgresql 8.2 via pgvm  
-  ```curl -L https://raw.github.com/gist/4711321/2_db.sh | bash```  
+  ```curl -L https://gist.github.com/lucasdavila/4711321/raw/b81fda23bb287dae89b24f771ba30a318facb30d/2_db.sh | bash```  
 
 * Clone do código fonte  
   ```git clone git://github.com/portabilis/ieducar.git```    
@@ -41,7 +41,7 @@ Com um usuário <b>diferente do root</b>, execute os comandos abaixo:
   ```bash ~/ieducar/ieducar/scripts/install_pear_packages.sh```  
 
 * Configuração do apache  
-  ```curl -L https://raw.github.com/gist/4711321/3_vhost.sh | bash```  
+  ```curl -L https://gist.github.com/lucasdavila/4711321/raw/be0ca20be5e092dbe05a23cbb5ff6ba01c4b9af9/3_vhost.sh | bash```  
 
 * Configuração git  
   ```git config --global user.name "Seu Nome Completo"```    
