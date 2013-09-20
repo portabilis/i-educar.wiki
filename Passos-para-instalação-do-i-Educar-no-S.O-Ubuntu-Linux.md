@@ -28,7 +28,7 @@ Com um usuário <b>diferente do root</b>, execute os comandos abaixo:
 ### Instalação e configuração do ambiente de desenvolvimento
   
 * Instalação apache, php e pgvm  
-  ```curl -L https://gist.github.com/lucasdavila/4711321/raw/1_ambiente_desenvolvimento.sh```  
+  ```curl -L https://gist.github.com/lucasdavila/4711321/raw/1_ambiente_desenvolvimento.sh | bash```  
   ```source ~/.bashrc```  
 
 * Instalação banco de dados postgresql 8.2 via pgvm  
