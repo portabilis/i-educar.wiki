@@ -1,6 +1,6 @@
 Nesta página é apresentado um passo a passo, sobre como instalar o i-Educar no Sistema Operacional Ubuntu Linux:  
 
-* <b>Duvidas</b> sobre a instalação devem ser enviadas para o [Fórum de suporte i-Educar](http://www.softwarepublico.gov.br/dotlrn/clubs/ieducar/forums/forum-view?forum_id=6900707)
+* <b>Dúvidas</b> sobre a instalação devem ser enviadas para o [Fórum de suporte i-Educar](http://www.softwarepublico.gov.br/dotlrn/clubs/ieducar/forums/forum-view?forum_id=6900707)
 
 * <b>Bugs / sugestões</b> devem ser enviadas para o [Fórum de desenvolvimento i-Educar](http://www.softwarepublico.gov.br/dotlrn/clubs/ieducar/forums/forum-view?forum_id=6900706)
 
