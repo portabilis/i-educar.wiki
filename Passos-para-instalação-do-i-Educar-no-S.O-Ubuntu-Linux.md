@@ -67,6 +67,10 @@ Definir as configurações mailer, necessário para habilitar o envio de emails.
 ### Login
 Após salvar as configurações, o login pode ser feito na aplicação acessando http://ieducar.local/ com usuário e senha <b>admin</b>.
 
+### Migrações
+
+Devem ser executados todos sqls dos arquivos de migrações encontrados em ~/ieducar/ieducar/misc/database/deltas/portabilis/ a partir do número 53.
+
 ### Inicialização cluster postgresql
 A cada inicialização do sistema operacional, o cluster do postgres precisará ser inicializado executando:  
 ```bash ~/ieducar/ieducar/scripts/db.sh start```  
