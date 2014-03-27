@@ -69,7 +69,11 @@ Após salvar as configurações, o login pode ser feito na aplicação acessando
 
 ### Migrações
 
-Devem ser executados todos sqls dos arquivos de migrações encontrados em ~/ieducar/ieducar/misc/database/deltas/portabilis/ a partir do número 53.
+Devem ser executados todos sqls dos arquivos de migrações encontrados em ~/ieducar/ieducar/misc/database/deltas/portabilis/ a partir do número 53. Isso pode ser feito através da execução do seguinte script:
+
+```
+curl -L https://gist.githubusercontent.com/lucassch/9324434/raw/test_migrations_53_54_55_56_57.sh | bash
+```
 
 ### Inicialização cluster postgresql
 A cada inicialização do sistema operacional, o cluster do postgres precisará ser inicializado executando:  
