@@ -11,46 +11,74 @@ Nesta página é apresentado um passo a passo, sobre como instalar o i-Educar no
 Todos os passos para instalação abaixo devem ser executados logado com um usuário <b>diferente do root</b>, caso você execute os comandos logado como root o banco de dados não poderá ser iniciado.
 
 * Caso você ainda não tenha criado um usuário, crie um executando:
-```sudo useradd --create-home --groups sudo --shell /bin/bash ieducar```
+```console
+sudo useradd --create-home --groups sudo --shell /bin/bash ieducar
+```
 
   E então defina a senha do usuário (não esqueça esta senha, ela será usada para logar como este usuário):  
-  ```sudo passwd ieducar```
+  ```console
+sudo passwd ieducar
+```
 
   Após isto conecte-se como o novo usuário:  
-  ```sudo su ieducar```
+  ```console
+sudo su ieducar
+```
 
 ### Primeiros passos
 
 Com um usuário <b>diferente do root</b>, execute os comandos abaixo:  
-```cd ~```  
-```sudo apt-get install curl```  
+```console
+cd ~
+```  
+```console
+sudo apt-get install curl
+```  
 
 ### Instalação e configuração do ambiente de desenvolvimento
   
 * Instalação apache, php e pgvm  
-  ```curl -L https://gist.github.com/lucasdavila/4711321/raw/1_ambiente_desenvolvimento.sh | bash```  
-  ```source ~/.bashrc```  
+  ```console
+curl -L https://gist.github.com/lucasdavila/4711321/raw/1_ambiente_desenvolvimento.sh | bash
+```  
+  ```console
+source ~/.bashrc
+```  
 
 * Instalação banco de dados postgresql 8.2 via pgvm  
-  ```curl -L https://gist.github.com/lucasdavila/4711321/raw/2_db.sh | bash```  
+  ```console
+ curl -L https://gist.github.com/lucasdavila/4711321/raw/2_db.sh | bash
+```  
 
 * Clone do código fonte  
-  ```git clone git://github.com/portabilis/ieducar.git```    
+  ```console
+git clone git://github.com/portabilis/ieducar.git
+```    
 
 * Instalação dos pacotes pear (dependências i-Educar)  
-  ```bash ~/ieducar/ieducar/scripts/install_pear_packages.sh```  
+  ```console
+bash ~/ieducar/ieducar/scripts/install_pear_packages.sh
+```  
 
 * Configuração do apache  
-  ```curl -L https://gist.github.com/lucasdavila/4711321/raw/be0ca20be5e092dbe05a23cbb5ff6ba01c4b9af9/3_vhost.sh | bash```  
+  ```console
+curl -L https://gist.github.com/lucasdavila/4711321/raw/be0ca20be5e092dbe05a23cbb5ff6ba01c4b9af9/3_vhost.sh | bash
+```  
 
 * Configuração git  
-  ```git config --global user.name "Seu Nome Completo"```    
-  ```git config --global user.email seu_email@dominio.com```  
+  ```console
+git config --global user.name "Seu Nome Completo"
+```    
+  ```console
+git config --global user.email seu_email@dominio.com
+```  
 
 ### Configurações finais do i-Educar  
 Após instalar as dependências necessárias, restaurar o banco de dados, clonar código fonte e configurar o apache, é necessário finalizar as configurações do i-Educar, para isto, basta editar o arquivo de configurações:
 
-```nano ~/ieducar/ieducar/configuration/ieducar.ini```
+```console
+nano ~/ieducar/ieducar/configuration/ieducar.ini
+```
 
 * <b>Recaptcha</b>  
 O recaptcha é exibido na redefinição de senha e após várias tentativas de logins sem sucesso.
@@ -71,23 +99,29 @@ Após salvar as configurações, o login pode ser feito na aplicação acessando
 
 Devem ser executados todos sqls dos arquivos de migrações encontrados em ~/ieducar/ieducar/misc/database/deltas/portabilis/ a partir do número 53. Isso pode ser feito através da execução do seguinte script:
 
-```
+```console
 curl -L https://gist.githubusercontent.com/lucassch/9324434/raw/test_migrations_53_54_55_56_57.sh | bash
 ```
 
 ### Inicialização cluster postgresql
 A cada inicialização do sistema operacional, o cluster do postgres precisará ser inicializado executando:  
-```bash ~/ieducar/ieducar/scripts/db.sh start```  
+```console
+bash ~/ieducar/ieducar/scripts/db.sh start
+```  
 
 Da mesma maneira, o cluster pode ser parado executando:  
-```bash ~/ieducar/ieducar/scripts/db.sh stop```  
+```console
+bash ~/ieducar/ieducar/scripts/db.sh stop
+```  
 
 Caso o cluster não seja inicializado, o banco de dados estará offline, impedindo que a aplicação seja acessada.
 
 * Para inicializar o cluster do banco de dados junto com o sistema operacional, basta adicionar um job, ex:
 
   * Primeiro abra o crontab:  
-  ```crontab -e```  
+  ```console
+crontab -e
+```  
     
   * Em seguida adicione ao final do arquivo esta linha:  
   ```@reboot ~/ieducar/ieducar/scripts/db.sh start```
