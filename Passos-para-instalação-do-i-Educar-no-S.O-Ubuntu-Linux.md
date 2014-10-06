@@ -39,7 +39,7 @@ sudo apt-get install curl
   
 * Instalação apache, php e pgvm  
   ```console
-curl -L https://gist.github.com/lucasdavila/4711321/raw/1_ambiente_desenvolvimento.sh | bash
+curl -L https://gist.githubusercontent.com/portabilisgist/fc64c83eea6618e66b42/raw | bash
 ```  
   ```console
 source ~/.bashrc
@@ -47,7 +47,7 @@ source ~/.bashrc
 
 * Instalação banco de dados postgresql 8.2 via pgvm  
   ```console
- curl -L https://gist.github.com/lucasdavila/4711321/raw/2_db.sh | bash
+ curl -L https://gist.githubusercontent.com/portabilisgist/1f57aef6beca23cd5290/raw | bash
 ```  
 
 * Clone do código fonte  
@@ -62,7 +62,7 @@ bash ~/ieducar/ieducar/scripts/install_pear_packages.sh
 
 * Configuração do apache  
   ```console
-curl -L https://gist.github.com/lucasdavila/4711321/raw/be0ca20be5e092dbe05a23cbb5ff6ba01c4b9af9/3_vhost.sh | bash
+curl -L https://gist.githubusercontent.com/portabilisgist/49c0c1530bdb1e273333/raw/ | bash
 ```  
 
 * Configuração git  
