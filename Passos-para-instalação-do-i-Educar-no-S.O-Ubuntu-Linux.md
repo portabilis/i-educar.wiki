@@ -33,6 +33,7 @@ cd ~
 ```  
 ```console
 sudo apt-get install curl
+sudo apt-get install php5-curl
 ```  
 
 ### Instalação e configuração do ambiente de desenvolvimento
