@@ -1,1 +1,1 @@
-Welcome to the ieducar wiki!
+[[Como contribuir]]
