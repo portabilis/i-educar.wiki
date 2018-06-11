@@ -1,4 +1,4 @@
-Roadmap sugerido por [@diegoholiveira](https://github.com/diegoholiveira) e que deve ser o caminho que seguiremos. Abriremos discussão em breve sobre o assunto.
+Planejamento sugerido por [@diegoholiveira](https://github.com/diegoholiveira) e que deve ser o caminho que seguiremos. Abriremos discussão em breve sobre o assunto.
 
 ## 1) Adotar padrões da comunidade:
 
