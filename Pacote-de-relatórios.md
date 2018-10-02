@@ -1,5 +1,3 @@
-## Novo pacote de relatórios
-
 Para adicionar o novo pacote de relatórios ao i-Educar, é necessário realizar algumas configurações.
 
 ### Atualizar o i-Educar.
