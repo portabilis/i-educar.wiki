@@ -36,7 +36,7 @@ Agora você precisará configurar a integração do pacote de relatórios com o 
 Abra o arquivo `ieducar/configuration/ieducar.ini` e adicione a seguinte linha as configurações dos relatórios:
 
 ```terminal
-report.source_path = /home/portabilis/ieducar/ieducar/modules/Reports/ReportSources
+report.source_path = /home/portabilis/ieducar/ieducar/modules/Reports/ReportSources/
 ```
 
 Altere também o arquivo `phinx.php`, para adicionar as migrations dos relatórios:
