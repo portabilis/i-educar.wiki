@@ -71,4 +71,24 @@ docker-compose exec ieducar_1604 ieducar/vendor/bin/phinx seed:run -s StartingRe
 docker-compose exec ieducar_1604 ieducar/vendor/bin/phinx migrate
 ```
 
+### Configurando permissões
+
+Para que tudo funcione adequadamente, principalmente a parte de relatórios, é
+necessário definir algumas permissões especiais em pastas e arquivos. Use os
+comandos abaixo:
+
+```terminal
+docker-compose exec ieducar_1604 chmod +x ieducar/vendor/cossou/jasperphp/src/JasperStarter/bin/jasperstarter
+docker-compose exec ieducar_1604 chmod 777 -R ieducar/modules/Reports/ReportSources/
+```
+
+### Compilando arquivos do JasperReports
+
+```terminal
+docker-compose exec ieducar_1604 bash
+cd ieducar/modules/Reports/ReportSources
+for line in $(ls -a | sort | grep .jrxml | sed -e "s/\.jrxml//"); do $(../../../vendor/cossou/jasperphp/src/JasperStarter/bin/jasperstarter cp $line.jrxml -o $line); done
+```
+
+
 Após realizar os passos acima, os relatórios estarão disponíveis para serem utilizados.
