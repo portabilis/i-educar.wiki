@@ -1,3 +1,5 @@
+> **Importante:** se você estiver utilizando a versão 2.1.x do i-Educar, utilize os comandos de instalação que se encontram no [repositório](https://github.com/portabilis/i-educar-reports-package).
+
 Para adicionar o novo pacote de relatórios ao i-Educar, é necessário realizar algumas configurações.
 
 ### Atualizar o i-Educar.
