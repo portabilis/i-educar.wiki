@@ -1,4 +1,4 @@
-Comando do Artisan para restaurar um backup do banco de dados:
+Comando do [Artisan](https://laravel.com/docs/artisan) para restaurar um backup do banco de dados:
 
 ```bash
 docker-compose exec php artisan database:restore <database> <filename>
