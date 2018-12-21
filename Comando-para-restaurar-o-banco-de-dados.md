@@ -14,7 +14,7 @@ O comando executa os seguintes passos:
   - `filename` deve ser o caminho relativo a partir do root do projeto.
 - Executa o script de alteração do `search_path`.
 
-Para utilizar este comando, é preciso compilar a imagem `php` do projeto executando:
+Este comando está disponível desde a versão 2.1.1, para utilizá-lo é preciso compilar a imagem `php` do projeto executando:
 
 ```bash
 docker-compose down
