@@ -1,5 +1,3 @@
-# Sistema de upload do i-Educar
-
 ## Tipos de upload para o i-Educar
 
 * Local
