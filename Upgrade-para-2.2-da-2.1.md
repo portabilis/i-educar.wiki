@@ -1,4 +1,4 @@
-Para fazer o upgrade para a versão [2.2](https://github.com/portabilis/i-educar/releases/tag/2.2.0) da versão [2.1](https://github.com/portabilis/i-educar/releases/tag/2.1.19-upgrade) do i-Educar, você precisará
+Para fazer o upgrade para a versão [2.2](https://github.com/portabilis/i-educar/releases/tag/2.2.0) da versão [2.1](https://github.com/portabilis/i-educar/releases/tag/2.1.22-upgrade) do i-Educar, você precisará
 executar os seguintes passos:
 
 **Importante: faça o backup do seu banco de dados, antes de iniciar estes procedimentos.**
@@ -7,7 +7,7 @@ executar os seguintes passos:
 
 ```bash
 git fetch
-git checkout 2.1.19-upgrade
+git checkout 2.1.22-upgrade
 
 git -C ieducar/modules/Reports fetch
 git checkout 2.1.1-upgrade
