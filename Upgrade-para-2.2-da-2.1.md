@@ -31,6 +31,9 @@ git -C ieducar/modules/Reports pull
 # (Docker) docker-compose up -d
 # (Docker) docker-compose exec php composer update-install
 composer update-install
+
+# Apague a pasta após validar suas configurações
+rm -rf ieducar/configuration
 ```
 
 Sua instalação estará atualizada e você poderá realizar seu
