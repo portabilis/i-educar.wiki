@@ -18,13 +18,11 @@ restaurá-lo após a atualização do seu código fonte.
 ```bash
 docker-compose down
 
-git checkout master
-git pull
+git checkout 2.1.0
 rm -rf ieducar/vendor
 git checkout ieducar/vendor
 
-git -C ieducar/modules/Reports checkout master
-git -C ieducar/modules/Reports pull
+git -C ieducar/modules/Reports checkout 2.1.0
 
 docker-compose build
 docker-compose up -d
