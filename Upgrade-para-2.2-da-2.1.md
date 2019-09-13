@@ -22,10 +22,8 @@ Então atualize o código fonte:
 # (Docker) docker-compose down
 
 git checkout 2.2.0
-git pull
 
 git -C ieducar/modules/Reports checkout 2.2.0
-git -C ieducar/modules/Reports pull
 
 # (Docker) docker-compose build
 # (Docker) docker-compose up -d
