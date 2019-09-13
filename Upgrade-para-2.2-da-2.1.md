@@ -10,7 +10,7 @@ git fetch
 git checkout 2.1.23-upgrade
 
 git -C ieducar/modules/Reports fetch
-git checkout 2.1.1-upgrade
+git -C ieducar/modules/Reports checkout 2.1.1-upgrade
 
 # (Docker) docker-compose exec php artisan migrate
 php artisan migrate
