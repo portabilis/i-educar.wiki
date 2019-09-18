@@ -7,7 +7,7 @@ executar os seguintes passos:
 
 ```bash
 git fetch
-git checkout 2.1.23-upgrade
+git checkout 2.1.24-upgrade
 
 git -C ieducar/modules/Reports fetch
 git -C ieducar/modules/Reports checkout 2.1.1-upgrade
