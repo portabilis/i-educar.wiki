@@ -67,7 +67,7 @@ Sua instalação estará atualizada e você poderá realizar seu
 6. Baixe a última **release** da versão `2.2.x` em https://github.com/portabilis/i-educar/releases.
 
 <p align="center">
-  <img width="986" alt="Screen Shot 2019-09-24 at 17 01 18" src="https://user-images.githubusercontent.com/957395/65546068-17d59700-deed-11e9-8925-6461879677a0.png">
+  <img width="676" alt="Screen Shot 2019-09-30 at 15 39 30" src="https://user-images.githubusercontent.com/957395/65906265-9f615100-e398-11e9-91c9-331a6dcb4f0e.png">
 </p>
 
 7. Substitua a instalação do i-Educar pelo conteúdo do arquivo `ieducar-2.2.x.tar.gz`.
