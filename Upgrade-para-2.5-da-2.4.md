@@ -23,13 +23,13 @@ git -C ieducar/modules/Reports checkout 2.4.0
 
 # (Docker) docker-compose exec php artisan migrate
 php artisan migrate
+
+# (Docker) docker-compose down
 ```
 
-Então atualize o código fonte:
+Atualize o código fonte:
 
 ```bash
-# (Docker) docker-compose down
-
 git checkout 2.5.0
 
 git -C ieducar/modules/Reports checkout 2.5.0
