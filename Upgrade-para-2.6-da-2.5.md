@@ -34,12 +34,17 @@ git checkout 2.6.0
 git -C ieducar/modules/Reports checkout 2.6.0
 
 rm -r tests/Browser/
+mkdir -p packages/portabilis/
 mv ieducar/modules/Reports packages/portabilis/i-educar-reports-package
 
 # (Docker) docker-compose build
 # (Docker) docker-compose up -d
 # (Docker) docker-compose exec php composer update-install
 composer update-install
+
+# (Docker) docker-compose exec php artisan community:reports:link
+php artisan community:reports:link
+
 ```
 
 Sua instalação estará atualizada e você poderá realizar seu
