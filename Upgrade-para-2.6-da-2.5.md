@@ -15,16 +15,19 @@ Para fazer o upgrade para a versão [2.6](https://github.com/portabilis/i-educar
 
 ```bash
 git fetch
-git checkout 2.5.0
+git checkout 2.5.4-upgrade
 
 git -C ieducar/modules/Reports fetch
-git -C ieducar/modules/Reports checkout 2.5.0
+git -C ieducar/modules/Reports checkout 2.5.2-upgrade
 
 # (Docker) docker-compose exec php artisan migrate
 php artisan migrate
 
 # (Docker) docker-compose down
 ```
+
+**Neste ponto é necessário fazer backup do seu banco de dados versão 9.5, instalar a versão 13 e fazer a restauração na nova versão.**
+Caso você utilize Docker, faça a restauração logo após o comando `docker-compose up -d` abaixo.
 
 Atualize o código fonte:
 
@@ -33,18 +36,20 @@ git checkout 2.6.0
 
 git -C ieducar/modules/Reports checkout 2.6.0
 
-rm -r tests/Browser/
+rm -rf tests/Browser/
 mkdir -p packages/portabilis/
 mv ieducar/modules/Reports packages/portabilis/i-educar-reports-package
 
 # (Docker) docker-compose build
 # (Docker) docker-compose up -d
+
 # (Docker) docker-compose exec php composer update-install
+# (Docker) docker-compose exec php composer update --plug-and-play
 composer update-install
+composer update --plug-and-play
 
 # (Docker) docker-compose exec php artisan community:reports:link
 php artisan community:reports:link
-
 ```
 
 Sua instalação estará atualizada e você poderá realizar seu
