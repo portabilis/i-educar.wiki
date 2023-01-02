@@ -355,57 +355,6 @@ _* Parâmetro obrigatório_
 }
 ```
 
-#### Recuperar alunos pelo CPF do pai, mãe ou responsável
-
-```
-URL /module/Api/Aluno?oper=get&resource=alunos_by_guardian_cpf&aluno_id=1&cpf=12345678900
-```
-
-**Descrição**
-
-Essa requisição retorna alunos vinculados à um CPF de pai, mãe e responsável. Porém, por segurança, é necessário
-informar o código de um dos alunos vinculados.
-
-**Parâmetros**
-
-Nome|Tipo|Descrição
-----|----|---------
-*aluno_id|integer|Código de um dos alunos vinculados
-*cpf|integer ou string|CPF do pai, mãe ou responsável
-
-_* Parâmetro obrigatório_
-
-**Exemplos de resposta**
-
-```JSON
-{
-    "alunos": [
-        {
-            "aluno_id": "1",
-            "nome_aluno": "Fulaninho da Silva"
-        }
-    ],
-    "any_error_msg": false,
-    "msgs": [],
-    "oper": "get",
-    "resource": "alunos_by_guardian_cpf"
-}
-```
-
-```JSON
-{
-    "any_error_msg": true,
-    "msgs": [
-        {
-            "msg": "N\u00e3o foi encontrado nenhum v\u00ednculos entre esse aluno e cpf.",
-            "type": "error"
-        }
-    ],
-    "oper": "get",
-    "resource": "alunos_by_guardian_cpf"
-}
-```
-
 #### Recuperar cursos
 
 ```
@@ -1061,56 +1010,6 @@ _* Parâmetro obrigatório_
             "disciplinas": [1, 2, 3, 9, 11]
         }
     ]
-}
-```
-
-#### Retornar alunos de determinada turma
-
-Retornar alunos de determinada turma
-
-```
-URL /module/Api/Turma?oper=get&resource=alunos-matriculados-turma&instituicao_id=1&turma_id=1
-```
-
-**Parâmetros**
-
-Nome|Tipo|Descrição
-----|----|---------
-*instituicao_id|integer| Código da instituição
-*turma_id|integer| Código da turma
-disciplina_id|integer| Código da disciplina para que elimine alunos dispensados
-data_matricula|date| Data para filtrar os alunos que estavam enturmados naquele dia, formato y-m-d
-
-_* Parâmetro obrigatório_
-
-**Exemplos de resposta**
-
-```JSON
-{
-    "alunos": [
-        {
-            "id": "2603",
-            "dependencia": false,
-            "sequencia": "1",
-            "data_enturmacao": "2019-01-01"
-        },
-        {
-            "id": "2846",
-            "dependencia": true,
-            "sequencia": "2",
-            "data_enturmacao": "2019-01-01"
-        },
-        {
-            "id": "2848",
-            "dependencia": false,
-            "sequencia": "0",
-            "data_enturmacao": "2019-01-01"
-        }
-    ],
-    "any_error_msg": false,
-    "msgs": [],
-    "oper": "get",
-    "resource": "alunos-matriculados-turma"
 }
 ```
 
