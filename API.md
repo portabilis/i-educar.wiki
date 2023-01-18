@@ -1003,6 +1003,7 @@ _* Parâmetro obrigatório_
             "servidor_id": "",
             "turma_id": "",
             "turno_id": "",
+            "serie_id": "",
             "permite_lancar_faltas_componente": "",
             "tipo_nota": "",
             "updated_at": "",
