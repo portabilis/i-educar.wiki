@@ -1,11 +1,11 @@
 # API i-Educar
 
-O i-Educar conta com uma API JSON que permite o acesso externo de outras aplicações. Para utilizá-la é necessário
+O i-Educar conta com uma API JSON que permite o acesso externo e integração com outras aplicações. Para utilizá-la é necessário
 possuir o token que cada aplicação possui configurado no seu arquivo `ieducar.ini`.
 
 ## Endpoints
 
-Existem inúmeros endpoints disponíveis para consultar informações do i-Educar, mais abaixo há a listagem completa.
+Existem inúmeros endpoints disponíveis para consultar informações do i-Educar. Abaixo há a listagem completa.
 
 ### Como fazer uma requisição
 
